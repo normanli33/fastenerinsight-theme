@@ -349,6 +349,7 @@
 {{!-- ═══════════════════════════════════════════
      NEWSLETTER
 ════════════════════════════════════════════ --}}
+{{!-- SIGNUPS PAUSED (members_signup_access=invite) — delete these comment markers to restore
 <section class="section" id="newsletter" aria-labelledby="newsletter-heading">
   <div class="container--narrow">
     <div class="newsletter reveal">
@@ -358,7 +359,6 @@
         <p>New standards summaries, practice guides, and industry news — one email per week. No filler. Unsubscribe any time.</p>
       </div>
       <div class="newsletter__form">
-        {{!-- Ghost Portal handles actual signup; this is the visual form --}}
         <input class="newsletter__input" type="email" placeholder="your@email.com" id="newsletter-email">
         <button class="newsletter__submit" onclick="ghostPortalSignup(event)">Subscribe — it's free</button>
         <span class="newsletter__note">No spam. No ads. Unsubscribe in one click.</span>
@@ -366,6 +366,7 @@
     </div>
   </div>
 </section>
+--}}
 
 <script>
 function ghostPortalSignup(e) {
